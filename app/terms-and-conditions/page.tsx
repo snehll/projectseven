@@ -6,6 +6,7 @@ import {
   useMediaQuery,
   CssBaseline,
   Button,
+  Link,
 } from "@mui/material";
 import { motion } from "framer-motion";
 import { ThemeProvider, createTheme } from "@mui/material/styles";
@@ -130,7 +131,7 @@ export default function PrivacyPolicy() {
                 align="justify"
                 fontSize={14}
                 sx={{ mb: 2, px: isMobile ? 0 : 25 }}>
-                Last Updated: October 23, 2025
+                Last Updated: December 9, 2026
               </Typography>
 
               <Typography
@@ -143,7 +144,7 @@ export default function PrivacyPolicy() {
                 Arab Emirates, having its registered office in Ras Al Khaimah
                 Free Zone (“Aegis Overseas,” “we,” “our,” or “us”), collects,
                 uses, stores, and protects your personal information when you
-                visit our website http://aegisoverseas.ae/ (“Website”).
+                visit our website https://aegisoverseas.ae/ (“Website”).
               </Typography>
 
               <Typography
@@ -173,9 +174,11 @@ export default function PrivacyPolicy() {
                 sx={{ pl: 2, mb: 2, px: isMobile ? 0 : 25 }}>
                 <ul style={{ margin: 0, paddingLeft: 20 }}>
                   <li>
-                    <strong>Personal information you provide directly:</strong>{" "}
-                    when you fill out a contact or callback form, including your
-                    name and phone number.
+                    We collect the information you provide through our contact
+                    form, including your name, email address and the contents
+                    of your message. We use this information to respond to your
+                    inquiry and for other purposes disclosed in this Privacy
+                    Policy, where permitted by applicable law.
                   </li>
                   <li>
                     <strong>Automatically collected information:</strong> such
@@ -413,7 +416,7 @@ export default function PrivacyPolicy() {
                 <br />
                 Email: iwan@aegisoverseas.ae
                 <br />
-                Website: http://aegisoverseas.ae/
+                Website: https://aegisoverseas.ae/
               </Typography>
             </motion.div>
           </Container>
@@ -423,6 +426,19 @@ export default function PrivacyPolicy() {
           <Typography variant="body2">
             © {new Date().getFullYear()} Aegis Overseas FZ-LLC. All rights
             reserved.
+          </Typography>
+          <Typography variant="body2" sx={{ mt: 1 }}>
+            <Link href="/terms-and-conditions" sx={{ color: "#4fc", mx: 1 }}>
+              Privacy Policy
+            </Link>
+            |
+            <Link href="/user-agreement" sx={{ color: "#4fc", mx: 1 }}>
+              Terms of Use
+            </Link>
+            |
+            <Link href="/trade-compliance" sx={{ color: "#4fc", mx: 1 }}>
+              Trade Compliance &amp; Export Controls
+            </Link>
           </Typography>
         </Box>
       </Box>

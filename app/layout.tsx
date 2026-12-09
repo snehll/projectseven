@@ -22,9 +22,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Aegis ",
+  title: "Aegis Overseas FZ-LLC | Spare Parts Trading & Commercial Brokerage",
   description:
-    "Aegis Overseas FZ-LLC is a global trading and brokerage firm specializing in cross-border wholesale supply chains. We connect manufacturers and buyers, negotiate favorable terms, and manage seamless logistics — all with full transparency and documented clarity.",
+    "UAE-based heavy equipment and machinery spare parts trading and commercial brokerage, subject to applicable licensing and trade requirements.",
 };
 
 export default function RootLayout({
@@ -35,10 +35,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        <title>Aegis</title>
+        <title>Aegis Overseas FZ-LLC | Spare Parts Trading &amp; Commercial Brokerage</title>
         <meta
           name="description"
-          content="Aegis Overseas FZ-LLC is a global trading and brokerage firm specializing in cross-border wholesale supply chains. We connect manufacturers and buyers, negotiate favorable terms, and manage seamless logistics — all with full transparency and documented clarity."
+          content="UAE-based heavy equipment and machinery spare parts trading and commercial brokerage, subject to applicable licensing and trade requirements."
         />
         <meta
           name="keywords"

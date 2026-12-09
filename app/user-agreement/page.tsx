@@ -6,6 +6,7 @@ import {
   useMediaQuery,
   CssBaseline,
   Button,
+  Link,
 } from "@mui/material";
 import { motion } from "framer-motion";
 import { ThemeProvider, createTheme } from "@mui/material/styles";
@@ -138,7 +139,7 @@ export default function UserAgreement() {
                 align="center"
                 fontSize={14}
                 sx={{ mb: 6, opacity: 0.8 }}>
-                Last updated: 23.03.2026
+                Last updated: 09.12.2026
               </Typography>
 
               <Box sx={{ px: isMobile ? 0 : 15 }}>
@@ -146,7 +147,7 @@ export default function UserAgreement() {
                   1. Introduction
                 </Typography>
                 <Typography paragraph align="justify" fontSize={15} sx={{ mb: 4, lineHeight: 1.6 }}>
-                  These Terms of Use (“Terms”) govern your access to and use of the website located at http://aegisoverseas.ae/ (“Website”), operated by Aegis Overseas FZ-LLC, a company incorporated in the Ras Al Khaimah Free Zone, United Arab Emirates (“Company”, “we”, “us”, or “our”).
+                  These Terms of Use (“Terms”) govern your access to and use of the website located at https://aegisoverseas.ae/ (“Website”), operated by Aegis Overseas FZ-LLC, a company incorporated in the Ras Al Khaimah Free Zone, United Arab Emirates (“Company”, “we”, “us”, or “our”).
                   <br /><br />
                   By accessing or using this Website, you agree to be bound by these Terms. If you do not agree, you must not use the Website.
                 </Typography>
@@ -171,23 +172,8 @@ export default function UserAgreement() {
                 <Typography variant="h5" gutterBottom sx={{ color: "text.primary", mt: 4 }}>
                   3. Scope of Services
                 </Typography>
-                <Typography paragraph align="justify" fontSize={15} sx={{ mb: 2, lineHeight: 1.6 }}>
-                  The Company operates as:
-                </Typography>
-                <ul style={{ marginBottom: 24, fontSize: 15, lineHeight: 1.8, paddingLeft: 20 }}>
-                  <li>Supplier (under direct contracts); and/or</li>
-                  <li>Broker/intermediary, facilitating transactions between third-party buyers and sellers</li>
-                </ul>
-                <Typography paragraph align="justify" fontSize={15} sx={{ mb: 2, lineHeight: 1.6 }}>
-                  When acting as a broker:
-                </Typography>
-                <ul style={{ marginBottom: 24, fontSize: 15, lineHeight: 1.8, paddingLeft: 20 }}>
-                  <li>The Company does not take ownership of goods</li>
-                  <li>The Company does not act as manufacturer or end supplier</li>
-                  <li>The Company earns commission-based compensation</li>
-                </ul>
                 <Typography paragraph align="justify" fontSize={15} sx={{ mb: 4, lineHeight: 1.6 }}>
-                  All specific rights and obligations are governed exclusively by separate written agreements.
+                  The Company acts as a supplier of eligible heavy equipment and machinery spare parts or as a commercial broker within the scope of Commercial Licence No. 5029096. The applicable role, remuneration and responsibilities are defined in each written agreement.
                 </Typography>
 
                 <Typography variant="h5" gutterBottom sx={{ color: "text.primary", mt: 4 }}>
@@ -264,7 +250,7 @@ export default function UserAgreement() {
                 <ul style={{ marginBottom: 24, fontSize: 15, lineHeight: 1.8, paddingLeft: 20 }}>
                   <li>Is not responsible for third-party performance</li>
                   <li>Does not guarantee third-party products or services</li>
-                  <li>Acts only within the role defined in the конкрет transaction (supplier or broker)</li>
+                  <li>Acts within the role defined in the specific transaction (supplier or broker)</li>
                 </ul>
                 <Typography paragraph align="justify" fontSize={15} sx={{ mb: 4, lineHeight: 1.6 }}>
                   All third-party engagements are subject to separate contractual terms.
@@ -286,6 +272,8 @@ export default function UserAgreement() {
                 </ul>
                 <Typography paragraph align="justify" fontSize={15} sx={{ mb: 4, lineHeight: 1.6 }}>
                   Binding obligations arise only under specific agreements.
+                  <br /><br />
+                  Third-party transportation and insurance services are subject to the terms of the relevant authorized providers and the applicable commercial agreement. Nothing in these Terms excludes liability that cannot lawfully be excluded.
                 </Typography>
 
                 <Typography variant="h5" gutterBottom sx={{ color: "text.primary", mt: 4 }}>
@@ -353,13 +341,15 @@ export default function UserAgreement() {
                 <Typography paragraph fontSize={15} sx={{ mb: 8, lineHeight: 1.8 }}>
                   Aegis Overseas FZ-LLC
                   <br />
-                  Ras Al Khaimah Free Zone
+                  Commercial Licence No. 5029096 | RAKEZ
                   <br />
-                  United Arab Emirates
-                  <br /><br />
+                  Registered address: VUEP0592, Compass Building – Al Hulaila, Al Hulaila Industrial Zone-FZ, Ras Al Khaimah, United Arab Emirates.
+                  <br />
+                  Licensed activities: Heavy Equipment &amp; Machinery Spare Parts Trading; Commercial Brokers.
+                  <br />
                   Email: iwan@aegisoverseas.ae
                   <br />
-                  Website: http://aegisoverseas.ae/
+                  Website: https://aegisoverseas.ae/
                 </Typography>
               </Box>
             </motion.div>
@@ -370,6 +360,19 @@ export default function UserAgreement() {
         <Box sx={{ bgcolor: "background.default", p: 4, textAlign: "center", borderTop: "1px solid rgba(79, 255, 204, 0.1)" }}>
           <Typography variant="body2" sx={{ color: "text.primary", opacity: 0.8 }}>
             © {new Date().getFullYear()} Aegis Overseas FZ-LLC. All rights reserved.
+          </Typography>
+          <Typography variant="body2" sx={{ mt: 1 }}>
+            <Link href="/terms-and-conditions" sx={{ color: "#4fc", mx: 1 }}>
+              Privacy Policy
+            </Link>
+            |
+            <Link href="/user-agreement" sx={{ color: "#4fc", mx: 1 }}>
+              Terms of Use
+            </Link>
+            |
+            <Link href="/trade-compliance" sx={{ color: "#4fc", mx: 1 }}>
+              Trade Compliance &amp; Export Controls
+            </Link>
           </Typography>
         </Box>
       </Box>

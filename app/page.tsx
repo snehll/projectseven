@@ -319,18 +319,19 @@ export default function Home() {
                 <br />
                 {/* Typing Animation for Title */}
                 <Typed
-                  text={"Welcome to Aegis Overseas FZ-LLC"}
+                  text={
+                    "Heavy Equipment & Machinery Spare Parts Trading | Commercial Brokerage"
+                  }
                   variant={isMobile ? "h4" : "h2"}
                 />
                 <br />
                 {/* Typing Animation for Body */}
                 <Typed
                   text={
-                    "We specialize in the supply of spare parts for industrial equipment such as generators, turbines, and more,"
+                    "Aegis Overseas FZ-LLC is a UAE-based company specializing in the trading of spare parts for heavy equipment and machinery and in commercial brokerage services within the scope of its commercial licence."
                   }
                   variant="h6"
                 />
-                <Typed text={"for production and resale."} variant="h6" />
                 <br />
                 {/* Button */}
                 <Button
@@ -383,17 +384,15 @@ export default function Home() {
                       About Us
                     </Typography>
                     <Typography variant="body1" paragraph>
-                      Aegis Overseas FZ-LLC is an international trading and
-                      brokerage company that helps customers organize
-                      cross-border wholesale supplies and logistics. <br />
-                      In addition to working under direct supply contracts, the
-                      company also acts as a broker - it connects manufacturers
-                      with buyers, helps negotiate commercial terms and arranges
-                      deliveries.
-                      <br />
-                      In such cases, Aegis does not take ownership of the goods
-                      and earns income in the form of a commission or a
-                      percentage fee from completed transactions. <br />
+                      We operate under two distinct business models. As a
+                      supplier, we trade eligible spare parts for heavy
+                      equipment and machinery under direct sales contracts. As a
+                      commercial broker, we facilitate transactions between
+                      independent buyers and sellers and may receive an agreed
+                      commission or brokerage fee. In brokerage transactions, we
+                      do not take title to the goods. Our role, remuneration and
+                      responsibilities are defined in the relevant written
+                      agreement. <br />
                       The company builds its work on clear rules and
                       transparency. Every deal is documented, commercially
                       reasonable and understandable for all parties - from the
@@ -510,14 +509,13 @@ export default function Home() {
                       Our Services
                     </Typography>
                     <Typography variant="body1" paragraph>
-                      We provide end-to-end international trading and brokerage
-                      services, connecting manufacturers with buyers worldwide.
-                      From sourcing products and negotiating commercial terms to
-                      arranging secure logistics and delivery, we ensure every
-                      transaction is transparent, documented, and commercially
-                      sound. Whether under direct supply contracts or as a
-                      trusted broker, we earn through commissions — never taking
-                      ownership of goods.
+                      We supply eligible spare parts for heavy equipment and
+                      machinery and provide commercial brokerage services,
+                      connecting manufacturers with buyers. Our work covers
+                      product sourcing, negotiation of commercial terms and
+                      coordination of delivery with authorized logistics
+                      providers, so that every transaction is transparent,
+                      documented and commercially sound.
                     </Typography>
 
                     <Button
@@ -565,9 +563,14 @@ export default function Home() {
                       Logistics
                     </Typography>
                     <Typography variant="body1" paragraph>
-                      Sea, road and air transport with optimal route planning,
-                      cargo insurance and online tracking. Clients receive firm
-                      delivery dates, clear pricing and dependable results.
+                      Where required in connection with our licensed
+                      activities, we coordinate shipment arrangements with
+                      independent, appropriately authorized logistics
+                      providers. Cargo insurance, where applicable, is arranged
+                      through authorized providers. Delivery estimates and
+                      tracking availability are subject to carrier
+                      arrangements, regulatory requirements and the applicable
+                      contract.
                     </Typography>
                     <Button
                       onClick={() => scrollToSection("contact")}
@@ -645,8 +648,16 @@ export default function Home() {
                   mx: "auto",
                 }}>
                 <Typography paragraph>
-                  <b>Address : </b>SFF00649 Compass Building Al Shohada Road Al
-                  Hamra Industrial Zone-FZ Ras AlKhaimah United Arab Emirates
+                  <b>Aegis Overseas FZ-LLC</b>
+                  <br />
+                  Commercial Licence No. 5029096 | RAKEZ
+                  <br />
+                  Registered address: VUEP0592, Compass Building – Al Hulaila,
+                  Al Hulaila Industrial Zone-FZ, Ras Al Khaimah, United Arab
+                  Emirates.
+                  <br />
+                  Licensed activities: Heavy Equipment &amp; Machinery Spare
+                  Parts Trading; Commercial Brokers.
                 </Typography>
                 <Typography paragraph>
                   <b>Email : </b>iwan@aegisoverseas.ae
@@ -740,6 +751,19 @@ export default function Home() {
           <Typography variant="body2">
             © {new Date().getFullYear()} Aegis Overseas FZ-LLC. All rights
             reserved.
+          </Typography>
+          <Typography variant="body2" sx={{ mt: 1 }}>
+            <Link href="/terms-and-conditions" sx={{ color: "#4fc", mx: 1 }}>
+              Privacy Policy
+            </Link>
+            |
+            <Link href="/user-agreement" sx={{ color: "#4fc", mx: 1 }}>
+              Terms of Use
+            </Link>
+            |
+            <Link href="/trade-compliance" sx={{ color: "#4fc", mx: 1 }}>
+              Trade Compliance &amp; Export Controls
+            </Link>
           </Typography>
         </Box>
       </Box>
